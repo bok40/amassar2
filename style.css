@@ -3,3 +3,67 @@
     padding: 0px;
     box-sizing: border-box;
 }
+
+.nada{
+    border: 2px solid black;
+    width: 400px;
+    height: 550px;
+    margin-inline: auto;
+    margin-top: 5px;
+}
+
+.foto{
+    border: 2px solid black;
+    width: 200px;
+    height: 200px;
+    margin-inline: right;
+}
+
+.ctt{
+    border: 2px solid black;
+    width: 180px;
+    height: 45px;
+}
+
+.ctt a{
+    
+}
+
+.nome, .cargo, .par, .email{
+    border: 1px solid gray;
+    margin-bottom: 13px;
+}
+
+.seg{
+    border: 1px solid gray;
+    margin-top: 40px;
+}
+
+footer p{
+    border: 2px solid black;
+    margin: 10px 20px 30px 40px;
+}
+
+.um, .tres{
+    border: 2px solid black;
+    margin-top: 15px;
+    display: inline-block;
+}
+
+.um{
+    width: 150px;
+    height: 89px;
+}
+
+.dois{
+    border: 2px solid black;
+    margin-inline: auto;
+    width: 20px;
+    height: 90px;
+    margin-top: -20px;
+}
+
+.tres{
+    width: 90px;
+    height: 89px;
+}
